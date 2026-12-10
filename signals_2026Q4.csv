@@ -1,7 +1,8 @@
 ﻿Date (日期),Ticker (股票代码),Name (名称),Type (类型),Volume (成交量),Signal Strength,Direction (方向),ML_Prob,ML_Detail,Pattern (形态),Daily_J,Weekly_J,Price,ATR,Stop_Loss (止损),Suggested_Shares (建议股数),Position_Size (建议仓位$)
-2026-12-08,COIN,Coinbase,Stock,8373000,Strong,Long,31.6%,XGB:0.54|LGB:0.28|LR:0.37|N:308|Base:0.28,Bullish Engulfing (看涨吞没),31.93,-5.91,98.67,8.5,81.67,29.0,2861.0
-2026-12-08,CRCL,,Stock,7438700,Strong,Long,34.3%,XGB:0.55|LGB:0.42|LR:0.39|N:304|Base:0.30,Bullish Engulfing (看涨吞没),36.42,-7.21,46.42,4.25,37.92,58.0,2692.0
-2026-12-08,NVDA,英伟达,Stock,230735700,Strong,Long,32.7%,XGB:0.48|LGB:0.53|LR:0.10|N:311|Base:0.35,Doji (十字星),-0.85,-4.85,129.86,11.12,107.62,22.0,2856.0
+2026-12-09,NVDA,英伟达,Stock,269721500,Strong,Long,34.4%,XGB:0.34|LGB:0.42|LR:0.09|N:312|Base:0.35,Doji (十字星),3.47,-2.91,132.82,10.72,111.38,23.0,3054.0
+2026-12-08,COIN,Coinbase,Stock,8405800,Strong,Long,31.6%,XGB:0.54|LGB:0.28|LR:0.37|N:308|Base:0.28,Bullish Engulfing (看涨吞没),31.93,-5.91,98.67,8.5,81.67,29.0,2861.0
+2026-12-08,CRCL,,Stock,7472100,Strong,Long,34.3%,XGB:0.55|LGB:0.42|LR:0.39|N:304|Base:0.30,Bullish Engulfing (看涨吞没),36.42,-7.21,46.42,4.25,37.92,58.0,2692.0
+2026-12-08,NVDA,英伟达,Stock,232135800,Strong,Long,32.7%,XGB:0.48|LGB:0.53|LR:0.10|N:311|Base:0.35,Doji (十字星),-0.85,-4.85,129.86,11.12,107.62,22.0,2856.0
 2026-12-07,AMD,超威半导体,Stock,22091100,Strong,Short,34.1%,XGB:0.30|LGB:0.38|LR:0.37|N:310|Base:0.34,Doji (十字星),68.23,13.57,428.69,40.93,510.55,6.0,2572.0
 2026-12-07,AVGO,,Stock,22523600,Strong,Short,36.6%,XGB:0.37|LGB:0.35|LR:0.36|N:310|Base:0.37,"Doji (十字星), Doji (十字星)",62.25,37.73,310.22,18.91,348.04,13.0,4032.0
 2026-12-07,COIN,Coinbase,Stock,15374100,Strong,Long,29.3%,XGB:0.32|LGB:0.31|LR:0.32|N:307|Base:0.28,Bullish Engulfing (看涨吞没),25.29,-6.0,98.55,8.78,80.99,28.0,2759.0
