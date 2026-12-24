@@ -1,5 +1,9 @@
 ﻿Date (日期),Ticker (股票代码),Name (名称),Type (类型),Volume (成交量),Signal Strength,Direction (方向),ML_Prob,ML_Detail,Pattern (形态),Daily_J,Weekly_J,Price,ATR,Stop_Loss (止损),Suggested_Shares (建议股数),Position_Size (建议仓位$)
-2026-12-22,NO_SIGNAL,无信号,Info,0,No Signal,无信号,N/A,N/A,无信号,,,,,,,
+2026-12-23,NO_SIGNAL,无信号,Info,0,No Signal,无信号,N/A,N/A,无信号,,,,,,,
+2026-12-22,IWM,罗素2000指数ETF,Index ETF,15835700,Strong,Short,34.6%,XGB:0.53|LGB:0.42|LR:0.35|N:310|Base:0.31,Doji (十字星),85.93,36.73,265.58,4.75,275.08,52,13810
+2026-12-22,AMZN,亚马逊,Stock,40069000,Strong,Short,49.8%,XGB:0.81|LGB:0.87|LR:0.79|N:312|Base:0.37,Doji (十字星),118.22,93.9,272.83,7.89,288.61,31,8457
+2026-12-22,META,元宇宙(Facebook),Stock,11998200,Strong + AI_Bear,Short,50.3%,XGB:0.88|LGB:0.76|LR:0.53|N:309|Base:0.40,"Doji (十字星), Doji (十字星)",100.41,101.36,732.04,24.92,781.88,10,7320
+2026-12-22,PLTR,帕兰提尔,Stock,18902500,Strong,Short,42.0%,XGB:0.42|LGB:0.54|LR:0.53|N:309|Base:0.39,Doji (十字星),98.95,97.11,205.75,8.62,222.99,29,5966
 2026-12-21,AMZN,亚马逊,Stock,42072900,Strong,Short,46.9%,XGB:0.63|LGB:0.81|LR:0.79|N:311|Base:0.37,Doji (十字星),110.11,88.47,269.62,8.24,286.1,30,8088
 2026-12-21,META,元宇宙(Facebook),Stock,14087800,Strong + Div,Short,49.5%,XGB:0.78|LGB:0.83|LR:0.51|N:308|Base:0.40,Doji (十字星),94.26,97.17,722.49,25.81,774.11,9,6502
 2026-12-21,PLTR,帕兰提尔,Stock,21479900,Strong,Short,42.4%,XGB:0.59|LGB:0.39|LR:0.57|N:308|Base:0.39,Doji (十字星),99.81,98.57,207.04,8.9,224.84,28,5797
